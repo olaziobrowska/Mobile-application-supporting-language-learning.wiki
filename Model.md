@@ -1,8 +1,7 @@
 # Model design
 
 **flashcard**:
-word
-
+word \\
 translatedWord
 
 **note**:
