@@ -1,10 +1,13 @@
 # Model design
 
 **flashcard**:
-word \\
+
+word
+
 translatedWord
 
 **note**:
+
 title
 
 date
@@ -12,6 +15,7 @@ date
 content
 
 **user**:
+
 nick
 
 email
@@ -19,6 +23,9 @@ email
 password
 
 **test**:
+
 user
+
 points
+
 date
