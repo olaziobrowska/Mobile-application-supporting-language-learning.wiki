@@ -1,9 +1,7 @@
 # Model design
 
-**flashcard**:
-
-word
-
+**flashcard**: <br/>
+word<br/>
 translatedWord
 
 **note**:
