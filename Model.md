@@ -21,7 +21,7 @@ surname<br/>
 email<br/>
 password<br/>
 
-**test**:<br/>
+**flashcardTest**:<br/>
 uid<br/>
 points<br/>
 maxPoints<br/>
