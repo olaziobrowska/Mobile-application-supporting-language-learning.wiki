@@ -4,26 +4,17 @@
 word<br/>
 translatedWord
 
-**note**:
-
-title
-
-date
-
+**note**:<br/>
+title<br/>
+date<br/>
 content
 
-**user**:
+**user**:<br/>
+nick<br/>
+email<br/>
+password<br/>
 
-nick
-
-email
-
-password
-
-**test**:
-
-user
-
-points
-
-date
+**test**:<br/>
+user<br/>
+points<br/>
+date<br/>
