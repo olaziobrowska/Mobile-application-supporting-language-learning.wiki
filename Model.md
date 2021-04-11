@@ -1,20 +1,33 @@
 # Model design
 
 **flashcard**: <br/>
+uid <br/>
 word<br/>
-translatedWord
+translatedWord<br/>
+positiveAnswers<br/>
+negativeAnswers<br/>
 
 **note**:<br/>
+uid <br/>
+lessonId <br/>
 title<br/>
 date<br/>
-content
+content : List<br/>
+attachment<br/>
 
 **user**:<br/>
-nick<br/>
+name<br/>
+surname<br/>
 email<br/>
 password<br/>
 
 **test**:<br/>
-user<br/>
+uid<br/>
 points<br/>
+maxPoints<br/>
 date<br/>
+
+**lesson**:<br/>
+uid<br/>
+name<br/>
+date
