@@ -20,6 +20,7 @@ name<br/>
 surname<br/>
 email<br/>
 password<br/>
+language<br/>
 
 **flashcardTest**:<br/>
 uid<br/>
@@ -30,4 +31,5 @@ date<br/>
 **lesson**:<br/>
 uid<br/>
 name<br/>
-date
+date<br/>
+language
